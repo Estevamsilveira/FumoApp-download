@@ -8,6 +8,7 @@ Grátis · Para Android · Funciona sem internet
 </p>
 
 Este aplicativo nasceu da necessidade de anotar os pesos dos fardos de tabaco com papel e caneta. Foi pensado para facilitar as anotações e os cálculos no dia a dia da safra, idealizado e feito por um filho de produtor, para produtores.
+
 *(Este aplicativo foi feito com auxílio de inteligência artificial.)*
 
 ## O que ele faz
